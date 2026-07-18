@@ -8,7 +8,7 @@ from one scene into the next (a color, a shape, a particle, a sound fading)
 ---
 
 ### Scene 1 — The Invisible Choice
-**Duration:** ~8-10s initial load + scroll-locked until first interaction
+**Duration:** ~6-8s initial load + scroll-locked until first interaction
 **Trigger:** page load (not scroll — this is the only scene that plays
 before scrolling is even possible)
 

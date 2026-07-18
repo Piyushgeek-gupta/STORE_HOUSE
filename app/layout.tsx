@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
 import { fontVariables } from "@/styles/fonts";
 
 import "./globals.css";
@@ -17,7 +18,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${fontVariables} bg-bg-void text-warm-white antialiased`}>
-        {children}
+        <SmoothScrollProvider>{children}</SmoothScrollProvider>
       </body>
     </html>
   );
