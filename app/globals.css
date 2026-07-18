@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens — the single source of truth for color/font hex values.
+ * Non-negotiable per docs/architecture.md: no hardcoded hex colors outside
+ * this block, no inline style={{}} in components.
+ */
+:root {
+  --bg-void: #0a0a0a;
+  --bg-card: #111111;
+  --warm-white: #edeae3;
+  --gold: #b89b6a;
+
+  /* Real font files (PP Neue Machina, Canela, Neue Montreal / Suisse
+   * International) are commercial and not bundled yet — see styles/fonts.ts.
+   * These stacks fall back to system fonts until licensed files are added. */
+  --font-display: "PP Neue Machina", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Canela", ui-serif, Georgia, serif;
+  --font-body: "Neue Montreal", "Suisse International", ui-sans-serif,
+    system-ui, sans-serif;
+}
+
+@theme inline {
+  --color-bg-void: var(--bg-void);
+  --color-bg-card: var(--bg-card);
+  --color-warm-white: var(--warm-white);
+  --color-gold: var(--gold);
+
+  --font-display: var(--font-display);
+  --font-serif: var(--font-serif);
+  --font-body: var(--font-body);
+}
+
+body {
+  background: var(--bg-void);
+  color: var(--warm-white);
+  font-family: var(--font-body);
+}
